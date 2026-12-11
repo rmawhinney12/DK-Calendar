@@ -1,7 +1,4 @@
 Train,Date,Start Time,End Time,Duration (Minutes)
-North Pole Express,2026-12-09,07:30 PM,09:00 PM,90
-North Pole Express,2026-12-10,05:00 PM,06:30 PM,90
-North Pole Express,2026-12-10,07:30 PM,09:00 PM,90
 North Pole Express,2026-12-11,05:00 PM,06:30 PM,90
 North Pole Express,2026-12-11,07:30 PM,09:00 PM,90
 North Pole Express,2026-12-12,11:30 AM,01:00 PM,90
@@ -55,6 +52,7 @@ Deer Creek Express,2027-01-22,03:30 PM,05:00 PM,90
 Chocolate Lovers Train,2027-01-22,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-01-23,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-01-23,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-01-23,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-01-25,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-01-25,03:30 PM,05:00 PM,90
 Monday Night Train,2027-01-25,07:00 PM,08:30 PM,90
@@ -64,6 +62,7 @@ Lakeside Limited,2027-01-29,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-01-29,03:30 PM,05:00 PM,90
 Princess and Pirate Train,2027-01-30,12:00 PM,01:30 PM,90
 Deer Creek Express,2027-01-30,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-01-30,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-02-01,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-02-01,03:30 PM,05:00 PM,90
 Monday Night Train,2027-02-01,07:00 PM,08:30 PM,90
@@ -74,6 +73,7 @@ Deer Creek Express,2027-02-05,03:30 PM,05:00 PM,90
 Chocolate Lovers Train,2027-02-05,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-02-06,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-02-06,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-02-06,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-02-08,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-02-08,03:30 PM,05:00 PM,90
 Monday Night Train,2027-02-08,07:00 PM,08:30 PM,90
@@ -93,6 +93,7 @@ Deer Creek Express,2027-02-19,03:30 PM,05:00 PM,90
 Chocolate Lovers Train,2027-02-19,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-02-20,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-02-20,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-02-20,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-02-22,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-02-22,03:30 PM,05:00 PM,90
 Monday Night Train,2027-02-22,07:00 PM,08:30 PM,90
@@ -100,6 +101,7 @@ Lakeside Limited,2027-02-25,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-02-25,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-02-26,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-02-26,03:30 PM,05:00 PM,90
+Rock-n-Roll Train,2027-02-26,07:00 PM,08:30 PM,90
 Princess and Pirate Train,2027-02-27,12:00 PM,01:30 PM,90
 Deer Creek Express,2027-02-27,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-03-01,12:00 PM,02:00 PM,120
@@ -112,6 +114,7 @@ Deer Creek Express,2027-03-05,03:30 PM,05:00 PM,90
 Chocolate Lovers Train,2027-03-05,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-03-06,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-06,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-03-06,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-03-08,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-08,03:30 PM,05:00 PM,90
 Monday Night Train,2027-03-08,07:00 PM,08:30 PM,90
@@ -128,9 +131,10 @@ Lakeside Limited,2027-03-18,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-18,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-03-19,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-19,03:30 PM,05:00 PM,90
-Chocolate Lovers Train,2027-03-19,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-03-20,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-20,03:30 PM,05:00 PM,90
+Chocolate Lovers Train,2027-03-20,07:00 PM,08:30 PM,90
+Wine & Cheese Tasting Train ,2027-03-20,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-03-22,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-22,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-03-25,12:00 PM,02:00 PM,120
@@ -146,6 +150,7 @@ Deer Creek Express,2027-04-02,03:30 PM,05:00 PM,90
 Chocolate Lovers Train,2027-04-02,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-04-03,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-04-03,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-04-03,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-04-05,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-04-05,03:30 PM,05:00 PM,90
 Monday Night Train,2027-04-05,07:00 PM,08:30 PM,90
@@ -165,6 +170,7 @@ Deer Creek Express,2027-04-16,03:30 PM,05:00 PM,90
 Chocolate Lovers Train,2027-04-16,07:00 PM,08:30 PM,90
 Princess and Pirate Train,2027-04-17,12:00 PM,01:30 PM,90
 Deer Creek Express,2027-04-17,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-04-17,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-04-19,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-04-19,03:30 PM,05:00 PM,90
 Monday Night Train,2027-04-19,07:00 PM,08:30 PM,90
@@ -184,6 +190,7 @@ Deer Creek Express,2027-04-30,03:30 PM,05:00 PM,90
 Rock-n-Roll Train,2027-04-30,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-05-01,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-05-01,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-05-01,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-05-03,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-05-03,03:30 PM,05:00 PM,90
 Monday Night Train,2027-05-03,07:00 PM,08:30 PM,90
@@ -206,6 +213,7 @@ Lakeside Limited,2027-05-14,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-05-14,03:30 PM,05:00 PM,90
 Princess and Pirate Train,2027-05-15,12:00 PM,01:30 PM,90
 Deer Creek Express,2027-05-15,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-05-15,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-05-17,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-05-17,03:30 PM,05:00 PM,90
 Monday Night Train,2027-05-17,07:00 PM,08:30 PM,90
@@ -228,6 +236,7 @@ Lakeside Limited,2027-05-28,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-05-28,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-05-29,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-05-29,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-05-29,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-05-31,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-05-31,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-06-02,12:00 PM,02:00 PM,120
@@ -248,6 +257,7 @@ Lakeside Limited,2027-06-11,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-06-11,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-06-12,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-06-12,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-06-12,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-06-14,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-06-14,03:30 PM,05:00 PM,90
 Monday Night Train,2027-06-14,07:00 PM,08:30 PM,90
@@ -267,6 +277,7 @@ Lakeside Limited,2027-06-23,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-06-23,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-06-24,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-06-24,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-06-26,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-06-28,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-06-28,03:30 PM,05:00 PM,90
 Monday Night Train,2027-06-28,07:00 PM,08:30 PM,90
@@ -284,9 +295,9 @@ Lakeside Limited,2027-07-08,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-07-08,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-07-09,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-07-09,03:30 PM,05:00 PM,90
-Princess and Pirate Train,2027-07-09,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-07-10,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-07-10,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-07-10,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-07-12,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-07-12,03:30 PM,05:00 PM,90
 Monday Night Train,2027-07-12,07:00 PM,08:30 PM,90
@@ -296,6 +307,7 @@ Lakeside Limited,2027-07-15,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-07-15,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-07-16,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-07-16,03:30 PM,05:00 PM,90
+Princess and Pirate Train,2027-07-16,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-07-17,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-07-17,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-07-19,12:00 PM,02:00 PM,120
@@ -344,6 +356,7 @@ Deer Creek Express,2027-08-13,03:30 PM,05:00 PM,90
 Princess and Pirate Train,2027-08-13,07:00 PM,08:30 PM,90
 Lakeside Limited,2027-08-14,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-08-14,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-08-14,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-08-16,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-08-16,03:30 PM,05:00 PM,90
 Monday Night Train,2027-08-16,07:00 PM,08:30 PM,90
@@ -366,6 +379,7 @@ Lakeside Limited,2027-08-27,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-08-27,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-08-28,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-08-28,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-08-28,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-08-30,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-08-30,03:30 PM,05:00 PM,90
 Monday Night Train,2027-08-30,07:00 PM,08:30 PM,90
@@ -377,6 +391,7 @@ Lakeside Limited,2027-09-03,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-09-03,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-09-04,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-09-04,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-09-04,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-09-06,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-09-06,03:30 PM,05:00 PM,90
 Monday Night Train,2027-09-06,07:00 PM,08:30 PM,90
@@ -399,6 +414,7 @@ Lakeside Limited,2027-09-17,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-09-17,03:30 PM,05:00 PM,90
 Princess and Pirate Train,2027-09-18,12:00 PM,01:30 PM,90
 Deer Creek Express,2027-09-18,03:30 PM,05:00 PM,90
+Wine & Cheese Tasting Train ,2027-09-18,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-09-20,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-09-20,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-09-22,12:00 PM,02:00 PM,120
