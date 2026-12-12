@@ -1,6 +1,4 @@
 Train,Date,Start Time,End Time,Duration (Minutes)
-North Pole Express,2026-12-11,05:00 PM,06:30 PM,90
-North Pole Express,2026-12-11,07:30 PM,09:00 PM,90
 North Pole Express,2026-12-12,11:30 AM,01:00 PM,90
 North Pole Express,2026-12-12,02:00 PM,03:30 PM,90
 North Pole Express,2026-12-12,05:00 PM,06:30 PM,90
@@ -131,15 +129,23 @@ Lakeside Limited,2027-03-18,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-18,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-03-19,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-19,03:30 PM,05:00 PM,90
+Easter Bunny Train,2027-03-20,10:00 AM,10:45 AM,45
+Easter Bunny Train,2027-03-20,12:00 PM,12:45 PM,45
 Lakeside Limited,2027-03-20,12:00 PM,02:00 PM,120
+Easter Bunny Train,2027-03-20,02:00 PM,02:45 PM,45
 Deer Creek Express,2027-03-20,03:30 PM,05:00 PM,90
 Chocolate Lovers Train,2027-03-20,07:00 PM,08:30 PM,90
 Wine & Cheese Tasting Train ,2027-03-20,07:00 PM,09:00 PM,120
 Lakeside Limited,2027-03-22,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-22,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-03-25,12:00 PM,02:00 PM,120
-Deer Creek Express,2027-03-25,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-03-26,12:00 PM,02:00 PM,120
+Easter Bunny Train,2027-03-26,04:00 PM,04:45 PM,45
+Easter Bunny Train,2027-03-26,06:00 PM,06:45 PM,45
+Easter Bunny Train,2027-03-27,10:00 AM,10:45 AM,45
+Easter Bunny Train,2027-03-27,12:00 PM,12:45 PM,45
+Easter Bunny Train,2027-03-27,02:00 PM,02:45 PM,45
+Easter Bunny Train,2027-03-27,04:00 PM,04:45 PM,45
 Lakeside Limited,2027-03-29,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-03-29,03:30 PM,05:00 PM,90
 Monday Night Train,2027-03-29,07:00 PM,08:30 PM,90
