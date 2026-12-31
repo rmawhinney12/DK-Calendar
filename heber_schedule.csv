@@ -1,7 +1,4 @@
 Train,Date,Start Time,End Time,Duration (Minutes)
-North Pole Express,2026-12-30,05:00 PM,06:30 PM,90
-North Pole Express,2026-12-30,07:30 PM,09:00 PM,90
-New Year's Eve Train,2026-12-31,09:30 PM,12:30 AM,180
 Lakeside Limited,2027-01-18,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-01-18,03:30 PM,05:00 PM,90
 Monday Night Train,2027-01-18,07:00 PM,08:30 PM,90
@@ -20,6 +17,7 @@ Lakeside Limited,2027-01-28,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-01-28,03:30 PM,05:00 PM,90
 Lakeside Limited,2027-01-29,12:00 PM,02:00 PM,120
 Deer Creek Express,2027-01-29,03:30 PM,05:00 PM,90
+Friday Night Train,2027-01-29,07:00 PM,08:30 PM,90
 Princess and Pirate Train,2027-01-30,12:00 PM,01:30 PM,90
 Deer Creek Express,2027-01-30,03:30 PM,05:00 PM,90
 Wine & Cheese Tasting Train ,2027-01-30,07:00 PM,09:00 PM,120
